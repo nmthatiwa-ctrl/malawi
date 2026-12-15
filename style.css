@@ -1,0 +1,26 @@
+body{
+    background-color: 'white';
+
+}
+.myimage{
+    width: 309px;
+    border-radius: 50%;
+
+}
+
+form div {
+    display: flex;
+    flex-direction: column;
+    
+}
+.container{
+    display: flex;
+    flex-direction: row;
+    padding: 1px;
+}
+.label{
+    padding: 1%;
+}
+input{
+    background-color:'white' ;
+}
